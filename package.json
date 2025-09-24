@@ -1,0 +1,13 @@
+{
+  "name": "bioladen-haendler-extractor",
+  "version": "3.9.1",
+  "description": "bioladen*/Weiling H\u00e4ndler-Extractor: 50km enforced, all categories, robust DETAILS loop, periodic dataset push, clean parsing.",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.5",
+    "playwright": "^1.47.2"
+  }
+}

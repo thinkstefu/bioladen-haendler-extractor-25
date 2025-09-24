@@ -1,0 +1,8 @@
+{
+  "actorSpecification": 1,
+  "name": "bioladen-haendler-extractor",
+  "title": "Weiling/bioladen* Extractor (v3.9.1)",
+  "version": "3.9.1",
+  "description": "Einmal zur Suche; PLZ iterativ; 50 km hart erzwungen; Biol\u00e4den, Marktst\u00e4nde & Lieferservice EIN; DETAILS-Loop; sauberes Parsing; periodisches Push.",
+  "dockerfile": "./Dockerfile"
+}
